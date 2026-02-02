@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Local app data
+data/
+*.db
+
+# Outputs
+manifesto.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+__init__.py
+*.xml

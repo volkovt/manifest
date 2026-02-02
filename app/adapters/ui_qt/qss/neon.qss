@@ -1,0 +1,72 @@
+QMainWindow, QWidget { background:#070a12; color:#eaf2ff; font-family:Segoe UI, Arial; font-size:12px; }
+QLabel#Title { font-size:24px; font-weight:800; color:#eaf2ff; }
+QLabel#Subtitle { color: rgba(234,242,255,0.65); }
+
+QFrame#NeonCard, QFrame#DevPanel {
+  background: rgba(12,18,34,0.92);
+  border: 1px solid rgba(110,170,255,0.28);
+  border-radius: 18px;
+}
+
+QPushButton#NeonButton, QPushButton {
+  padding:10px 14px; border-radius:14px;
+  border:1px solid rgba(120,190,255,0.38);
+  background: rgba(26,46,96,0.40); color:#eaf2ff;
+}
+QPushButton#NeonButton:hover, QPushButton:hover { border:1px solid rgba(120,220,255,0.80); background: rgba(36,64,140,0.55); }
+QPushButton#NeonButton:pressed, QPushButton:pressed { background: rgba(18,34,76,0.70); }
+QPushButton:disabled { color: rgba(234,242,255,0.30); border:1px solid rgba(120,190,255,0.14); background: rgba(26,46,96,0.18); }
+
+QLineEdit#NeonLineEdit, QLineEdit {
+  padding:10px 12px; border-radius:14px;
+  border:1px solid rgba(120,190,255,0.30);
+  background: rgba(8,12,22,0.95); color:#eaf2ff;
+  selection-background-color: rgba(120,220,255,0.35);
+}
+QLineEdit#NeonLineEdit:focus, QLineEdit:focus { border:1px solid rgba(120,220,255,0.80); }
+
+QComboBox#NeonCombo, QComboBox {
+  padding:8px 10px; border-radius:14px;
+  border:1px solid rgba(120,190,255,0.30);
+  background: rgba(8,12,22,0.95); color:#eaf2ff;
+}
+QComboBox QAbstractItemView {
+  background: rgba(8,12,22,0.98);
+  border:1px solid rgba(110,170,255,0.22);
+  selection-background-color: rgba(120,220,255,0.22);
+}
+
+QTreeView {
+  background: rgba(8,12,22,0.96);
+  border:1px solid rgba(110,170,255,0.22);
+  border-radius:14px; padding:8px; outline:0;
+}
+QTreeView::item { padding:6px 6px; border-radius:8px; }
+QTreeView::item:hover { background: rgba(120,220,255,0.10); }
+QTreeView::item:selected { background: rgba(120,220,255,0.22); border:1px solid rgba(120,220,255,0.30); }
+
+QTableWidget {
+  background: rgba(8,12,22,0.96);
+  border:1px solid rgba(110,170,255,0.22);
+  border-radius:14px;
+  gridline-color: rgba(110,170,255,0.12);
+}
+QHeaderView::section { background: rgba(12,18,34,0.92); color: rgba(234,242,255,0.85); padding:8px; border:0px; }
+
+QPlainTextEdit {
+  background: rgba(8,12,22,0.96);
+  border:1px solid rgba(110,170,255,0.22);
+  border-radius:14px; padding:10px;
+}
+
+QProgressBar { border:1px solid rgba(110,170,255,0.22); border-radius:10px; background: rgba(8,12,22,0.96); text-align:center; padding:2px; }
+QProgressBar::chunk { background: rgba(120,220,255,0.35); border-radius:8px; }
+
+QScrollBar:vertical { background: transparent; width:12px; margin:8px 4px 8px 4px; }
+QScrollBar::handle:vertical { background: rgba(120,220,255,0.25); border-radius:6px; min-height:30px; }
+QScrollBar::handle:vertical:hover { background: rgba(120,220,255,0.45); }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height:0px; }
+
+QFrame#Toast { background: rgba(12,18,34,0.95); border:1px solid rgba(120,220,255,0.40); border-radius:14px; }
+QLabel#ToastDot { color: rgba(120,220,255,0.95); font-size:16px; }
+QLabel#ToastText { color: rgba(234,242,255,0.90); }
